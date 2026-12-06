@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaima| Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+  <canvas id="bg-canvas"></canvas>
+  <!-- HEADER -->
+  <header class="header" id="header">
+  <a href="#home" class="logo">Chaima<span> Missaoui </span></a>
+
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#journey">My Way</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="header-actions">
+    <a href="#contact" class="btn-pill header-btn">Contact Me</a>
+    <button class="theme-btn" id="theme-btn" aria-label="Change theme"><i class="fa-solid fa-sun"></i></button>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+  <!-- HOME -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h1>Hi, It's <span class="grad">Missaoui Chaima </span></h1>
+      <h3>I'm a<span class="grad typing" id="type" > Web Developer </span></h3>
+      <p>Computer Science student passionate about web development and UI design, creating clean, modern and user-friendly websites.</p>
+
+      <div class="socials">
+        <a href="https://github.com/missaouicha18a" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/chaima-missaoui-7ab818401/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BPhl4cuFlTniBF2zcv1t2gA%3D%3D" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/wewewecicim/?__pwa=1#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:missaouichaima35@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+
+      <div class="btn-group">
+        <a href="#contact" class="btn btn-fill">Here</a>
+        <a href="#contact" class="btn btn-outline">Contact</a>
+      </div>
+    </div>
+
+    <div class="home-img">
+  <svg class="blob blob-1" viewBox="0 0 200 200" aria-hidden="true">
+    <path transform="translate(100 100)" d="M44.7,-58.3C57.6,-48.6,67.6,-34.4,72.4,-18.2C77.2,-2,76.8,16.2,69.1,30.6C61.4,45,46.4,55.6,30.2,63.4C14,71.2,-3.4,76.2,-19.6,72.3C-35.8,68.4,-50.8,55.6,-60.4,40.4C-70,25.2,-74.2,7.6,-71.4,-8.6C-68.6,-24.8,-58.8,-39.6,-46,-49.4C-33.2,-59.2,-16.6,-64,-0.7,-63C15.2,-62,31.8,-68,44.7,-58.3Z"/>
+  </svg>
+  <svg class="blob blob-2" viewBox="0 0 200 200" aria-hidden="true">
+    <path transform="translate(100 100)" d="M44.7,-58.3C57.6,-48.6,67.6,-34.4,72.4,-18.2C77.2,-2,76.8,16.2,69.1,30.6C61.4,45,46.4,55.6,30.2,63.4C14,71.2,-3.4,76.2,-19.6,72.3C-35.8,68.4,-50.8,55.6,-60.4,40.4C-70,25.2,-74.2,7.6,-71.4,-8.6C-68.6,-24.8,-58.8,-39.6,-46,-49.4C-33.2,-59.2,-16.6,-64,-0.7,-63C15.2,-62,31.8,-68,44.7,-58.3Z"/>
+  </svg>
+
+  <div class="img-circle">
+    <!-- PUT YOUR PHOTO HERE -->
+    <img src="profil.jpg" alt="Your photo" id="profile-photo">
+  </div>
+</div>
+  </section>
+   <div class="wave" aria-hidden="true">
+  <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path d="M0,64 C240,120 480,0 720,48 C960,96 1200,16 1440,64 L1440,120 L0,120 Z"/>
+  </svg>
+</div>
+   <!-- ABOUT -->
+  <section class="section" id="about">
+    <h2 class="title">About <span class="grad">Me</span></h2>
+
+    <div class="about-wrap">
+      <div class="about-img">
+        <!-- Put your second photo in the same folder and name it about.jpg -->
+        <img src="pic2.jpg" alt="Chaima Missaoui" onerror="this.parentElement.style.display='none'">
+      </div>
+      <p class="section-text">I'm Chaima, a second-year Computer Science (Licence 2) student at Saad Dahlab University, Blida 1. I'm learning web development and UI design, and I enjoy turning ideas into clean, responsive and user-friendly websites. I'm always curious to learn new technologies and improve my skills through practice and personal projects. I'm looking for opportunities to grow, collaborate and build real-world projects.</p>
+    </div>
+  </section>
+    <!-- MY WAY -->
+  <section class="section" id="journey">
+    <h2 class="title">My <span class="grad">Way</span></h2>
+    <div class="tabs-wrap">
+      <!-- mini header -->
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="education"><i class="fa-solid fa-graduation-cap"></i> Education</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="community"><i class="fa-solid fa-people-group"></i> Community</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="skills"><i class="fa-solid fa-code"></i> Skills</button>
+      </div>
+
+      <!-- EDUCATION -->
+      <div class="tab-panel" id="tab-education" role="tabpanel">
+        <div class="panel-grid">
+          <div class="panel-img">
+            <img src="images.jpg" alt="Saad Dahlab University, Blida 1" onerror="this.parentElement.style.display='none'">
+          </div>
+          <div class="panel-text">
+            <h3>Saad Dahlab University, Blida 1</h3>
+            <p> I am a second-year Computer Science student.</p>
+            <ul class="facts">
+              <li><i class="fa-solid fa-location-dot"></i> Blida, Algeria</li>
+              <li><i class="fa-solid fa-book"></i> Computer Science, Licence 2</li>
+              <li><i class="fa-solid fa-calendar"></i> 2025 - Present</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMMUNITY -->
+      <div class="tab-panel" id="tab-community" role="tabpanel" hidden>
+        <div class="panel-grid">
+          <div class="panel-img">
+            <img src="itc.jpg" alt="ITC Club" onerror="this.parentElement.style.display='none'">
+          </div>
+          <div class="panel-text">
+            <h3>ITC Club</h3>
+            <p> Frontend team </p>
+            <ul class="facts">
+              <li><i class="fa-solid fa-user-group"></i> Member</li>
+              <li><i class="fa-solid fa-calendar"></i> Since 2026</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- SKILLS -->
+      <div class="tab-panel" id="tab-skills" role="tabpanel" hidden>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h4>Programming Languages</h4>
+            <div class="skill-item" data-level="70">
+              <div class="skill-top"><span><i class="fa-brands fa-python"></i> Python</span><b></b></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill-item" data-level="65">
+              <div class="skill-top"><span><i class="fa-solid fa-c"></i> C</span><b></b></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill-item" data-level="55">
+              <div class="skill-top"><span><i class="fa-brands fa-java"></i> Java</span><b></b></div>
+              <div class="bar"><i></i></div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4>Web Development</h4>
+            <div class="skill-item" data-level="85">
+              <div class="skill-top"><span><i class="fa-brands fa-html5"></i> HTML</span><b></b></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <div class="skill-top"><span><i class="fa-brands fa-css3-alt"></i> CSS</span><b></b></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill-item" data-level="65">
+              <div class="skill-top"><span><i class="fa-brands fa-js"></i> JavaScript</span><b></b></div>
+              <div class="bar"><i></i></div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4>Tools</h4>
+            <div class="skill-item" data-level="60">
+              <div class="skill-top"><span><i class="fa-brands fa-git-alt"></i> Git</span><b></b></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="skill-item" data-level="60">
+              <div class="skill-top"><span><i class="fa-brands fa-github"></i> GitHub</span><b></b></div>
+              <div class="bar"><i></i></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="learning">
+          <h4><i class="fa-solid fa-seedling"></i> Still in progress</h4>
+          <p>I keep learning every day. </p>
+          <div class="tags"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- SERVICES -->
+<section class="section" id="services">
+  <h2 class="title">My <span class="grad">Services</span></h2>
+  <div class="cards">
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      <h4>Web Development</h4><p>Describe your service.</p>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+      <h4>UI Design</h4><p>Describe your service.</p>
+    </div>
+    <div class="card">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+      <h4>Responsive Design</h4><p>Describe your service.</p>
+    </div>
+  </div>
+</section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <h2 class="title">My <span class="grad">Projects</span></h2>
+    <div class="cards">
+      <div class="card"><h4>Project 1</h4><p>Project description.</p></div>
+      <div class="card"><h4>Project 2</h4><p>Project description.</p></div>
+      <div class="card"><h4>Project 3</h4><p>Project description.</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <h2 class="title">Contact <span class="grad">Me</span></h2>
+    <form class="contact-form" id="contact-form">
+      <input type="text" placeholder="Full name" required>
+      <input type="email" placeholder="Email address" required>
+      <textarea rows="6" placeholder="Your message" required></textarea>
+      <button type="submit" class="btn btn-fill">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Missaoui Chaima. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
